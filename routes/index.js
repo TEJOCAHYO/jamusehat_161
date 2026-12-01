@@ -15,6 +15,6 @@ router.use('/api', require('./api'));
 router.use('/admin', wajibAdmin, require('./admin'));
 
 // Route Khusus Pembeli
-router.use('/', wajibPembeli, require('./web'));
+router.use('/', require('./web'));
 
 module.exports = router;
